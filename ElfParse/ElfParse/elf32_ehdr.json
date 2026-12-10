@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jovibor/HexCtrl/master/docs/HexCtrl.Templates.Schema.json",
+  "TemplateName": "ELF32_Ehdr",
+  "Data": {
+    "endianness": "little",
+    "clrBk": "#e8f4ff",
+    "clrText": "#000000",
+    "Fields": [
+      {
+        "name": "e_ident",
+        "Fields": [
+          {"name": "magic", "type": "dword"},
+          {"name": "class", "type": "byte"},
+          {"name": "data", "type": "byte"},
+          {"name": "version", "type": "byte"},
+          {"name": "osabi", "type": "byte"},
+          {"name": "abiversion", "type": "byte"},
+          {"name": "pad", "type": "byte", "array": 7}
+        ]
+      },
+      {"name": "e_type", "type": "word"},
+      {"name": "e_machine", "type": "word"},
+      {"name": "e_version", "type": "dword"},
+      {"name": "e_entry", "type": "dword"},
+      {"name": "e_phoff", "type": "dword"},
+      {"name": "e_shoff", "type": "dword"},
+      {"name": "e_flags", "type": "dword"},
+      {"name": "e_ehsize", "type": "word"},
+      {"name": "e_phentsize", "type": "word"},
+      {"name": "e_phnum", "type": "word"},
+      {"name": "e_shentsize", "type": "word"},
+      {"name": "e_shnum", "type": "word"},
+      {"name": "e_shstrndx", "type": "word"}
+    ]
+  }
+}

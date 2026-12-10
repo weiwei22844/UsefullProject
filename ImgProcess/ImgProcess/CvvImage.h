@@ -13,8 +13,7 @@ public:
    /* Load image from specified file */
    virtual bool  Load( const char* filename, int desired_color = 1 );
    /* Load rectangle from the file */
-   virtual bool  LoadRect( const char* filename,
-      int desired_color, CvRect r );
+   virtual bool  LoadRect( const char* filename, int desired_color, CvRect r );
 #if defined WIN32 || defined _WIN32
    virtual bool  LoadRect( const char* filename,
       int desired_color, RECT r )
